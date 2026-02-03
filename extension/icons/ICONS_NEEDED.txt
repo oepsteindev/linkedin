@@ -1,0 +1,18 @@
+ICON PLACEHOLDERS
+
+To complete the Chrome extension, you need to add three PNG icon files:
+- icon-16.png (16x16 pixels)
+- icon-48.png (48x48 pixels)
+- icon-128.png (128x128 pixels)
+
+Recommended icon design:
+- Warning symbol (⚠️) or shield icon
+- Red or orange color scheme
+- Simple and recognizable at small sizes
+
+You can create icons using:
+- Online tools: https://www.favicon-generator.org/
+- Design software: Figma, Photoshop, GIMP
+- Icon libraries: FontAwesome, Material Icons
+
+Until you add real icons, the extension will use Chrome's default icon.

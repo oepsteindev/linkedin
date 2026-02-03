@@ -1,0 +1,211 @@
+:root {
+  font-family: -apple-system, system-ui, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  /* LinkedIn color palette */
+  --linkedin-blue: #0a66c2;
+  --linkedin-blue-dark: #004182;
+  --linkedin-blue-light: #378fe9;
+  --linkedin-bg: #f3f2ef;
+  --linkedin-white: #ffffff;
+  --linkedin-black: rgba(0, 0, 0, 0.9);
+  --linkedin-gray: rgba(0, 0, 0, 0.6);
+  --linkedin-gray-light: rgba(0, 0, 0, 0.08);
+  --linkedin-border: rgba(0, 0, 0, 0.15);
+  --linkedin-success: #057642;
+  --linkedin-error: #cc1016;
+
+  color: var(--linkedin-black);
+  background-color: var(--linkedin-bg);
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+a {
+  font-weight: 600;
+  color: var(--linkedin-blue);
+  text-decoration: none;
+  transition: color 0.15s ease-in-out;
+}
+
+a:hover {
+  color: var(--linkedin-blue-dark);
+  text-decoration: underline;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: var(--linkedin-bg);
+}
+
+h1 {
+  font-size: 2rem;
+  line-height: 1.2;
+  font-weight: 600;
+  color: var(--linkedin-black);
+  letter-spacing: -0.01em;
+}
+
+h2 {
+  font-size: 1.5rem;
+  line-height: 1.3;
+  font-weight: 600;
+  color: var(--linkedin-black);
+}
+
+h3 {
+  font-size: 1.25rem;
+  line-height: 1.4;
+  font-weight: 600;
+  color: var(--linkedin-black);
+}
+
+button {
+  border-radius: 24px;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  font-weight: 600;
+  font-family: inherit;
+  background-color: var(--linkedin-blue);
+  color: var(--linkedin-white);
+  cursor: pointer;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 0 0 0 rgba(0, 0, 0, 0.08);
+}
+
+button:hover {
+  background-color: var(--linkedin-blue-dark);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  transform: translateY(-1px);
+}
+
+button:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+button:focus,
+button:focus-visible {
+  outline: 2px solid var(--linkedin-blue);
+  outline-offset: 2px;
+}
+
+button:disabled {
+  background-color: var(--linkedin-gray-light);
+  color: var(--linkedin-gray);
+  cursor: not-allowed;
+  box-shadow: none;
+  transform: none;
+}
+
+button.secondary {
+  background-color: transparent;
+  color: var(--linkedin-gray);
+  border: 1px solid var(--linkedin-border);
+}
+
+button.secondary:hover:not(:disabled) {
+  background-color: var(--linkedin-gray-light);
+  border-color: var(--linkedin-black);
+  color: var(--linkedin-black);
+  box-shadow: none;
+  transform: none;
+}
+
+.card {
+  padding: 1.5rem;
+  background: var(--linkedin-white);
+  border-radius: 8px;
+  border: 1px solid var(--linkedin-border);
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.08), 0 2px 4px rgba(0, 0, 0, 0.08);
+  transition: box-shadow 0.2s ease-in-out;
+}
+
+.card:hover {
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.08), 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+#app {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+  width: 100%;
+}
+
+input,
+textarea,
+select {
+  width: 100%;
+  padding: 0.75rem 0.875rem;
+  border: 1px solid var(--linkedin-gray);
+  border-radius: 4px;
+  font-size: 0.875rem;
+  font-family: inherit;
+  color: var(--linkedin-black);
+  background: var(--linkedin-white);
+  transition: all 0.15s ease-in-out;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: var(--linkedin-gray);
+}
+
+input:hover,
+textarea:hover,
+select:hover {
+  border-color: var(--linkedin-black);
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  outline: none;
+  border-color: var(--linkedin-blue);
+  border-width: 2px;
+  padding: calc(0.75rem - 1px) calc(0.875rem - 1px);
+  box-shadow: 0 0 0 1px var(--linkedin-blue);
+}
+
+label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  color: var(--linkedin-black);
+  font-size: 0.875rem;
+  text-align: left;
+}
+
+.form-group {
+  margin-bottom: 1.125rem;
+}
+
+.error-message {
+  color: var(--linkedin-error);
+  font-size: 0.75rem;
+  margin-top: 0.375rem;
+  display: block;
+  font-weight: 500;
+}
+
+.success-message {
+  color: var(--linkedin-success);
+  font-size: 0.75rem;
+  margin-top: 0.375rem;
+  display: block;
+  font-weight: 500;
+}

@@ -1,0 +1,43 @@
+# Laravel
+/server/vendor
+/server/node_modules
+/server/.env
+/server/storage/*.key
+/server/database/*.sqlite
+/server/database/*.sqlite-journal
+/server/public/hot
+/server/public/storage
+/server/storage/logs
+/server/bootstrap/cache
+
+# Vue / Vite
+/client/node_modules
+/client/dist
+/client/.env
+/client/.env.local
+/client/.env.*.local
+
+# IDE
+.vscode
+.idea
+*.swp
+*.swo
+*~
+.DS_Store
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Secrets
+id_rsa
+id_rsa.pub
+*.pem
+
+# Claude
+.claude/
+
+# Extension (optional - if you want to exclude packed extension)
+/extension/*.zip
+/extension/*.crx
+/extension/*.pem
