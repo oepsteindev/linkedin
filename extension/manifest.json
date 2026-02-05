@@ -9,6 +9,7 @@
   ],
   "host_permissions": [
     "https://www.linkedin.com/*",
+    "http://linkedin.finespunmusic.com/*",
     "https://linkedin.finespunmusic.com/*"
   ],
   "action": {

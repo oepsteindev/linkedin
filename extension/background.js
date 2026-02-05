@@ -1,7 +1,7 @@
 // Background service worker
 
 // Default API endpoint
-const DEFAULT_API_ENDPOINT = 'https://linkedin.finespunmusic.com/api';
+const DEFAULT_API_ENDPOINT = 'http://linkedin.finespunmusic.com/api';
 
 // Store API endpoint in chrome.storage
 chrome.runtime.onInstalled.addListener(() => {

@@ -1,6 +1,6 @@
 // Popup script
 
-const DEFAULT_API_ENDPOINT = 'https://linkedin.finespunmusic.com/api';
+const DEFAULT_API_ENDPOINT = 'http://linkedin.finespunmusic.com/api';
 
 // Get API endpoint from storage
 async function getApiEndpoint() {
